@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة الملازم والكتب الجامعية - تفاصيل الكتب</title>
+    <link rel="stylesheet" href="stylecss.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>تفاصيل الكتب والملازم</h1>
+        <p>اضغط على السهم بجانب أي كتاب لعرض تفاصيله ومحاوره وحالة التوفر</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">المواد</a>
+        <a href="books.html">الكتب والملازم</a>
+        <a href="order.html">طلب كتاب</a>
+        <a href="faq.html">الأسئلة الشائعة</a>
+        <a href="about.html">عن المنصة</a>
+    </div>
+
+    <div class="container">
+        <h2>دليل تفاصيل جميع الكتب</h2>
+
+        <!-- 1. قواعد البيانات -->
+        <details id="book-db" class="book-details-box">
+            <summary class="book-summary">أساسيات قواعد البيانات (ملزمة مراجعة)</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> علوم الحاسوب وهندسة البرمجيات</p>
+                <p><b>النوع:</b> ملزمة مراجعة وتمارين</p>
+                <p><b>عدد الصفحات:</b> 140 صفحة</p>
+                <p><b>الحالة:</b> متوفر</p>
+                <hr>
+                <p>تغطي الجبر العلائقي، مخططات ER، وكتابة استعلامات SQL الأساسية مع أمثلة محلولة.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>مقدمة في النماذج العلائقية ومخططات ER.</li>
+                    <li>تحويل المخططات إلى جداول وتحديد المفاتيح.</li>
+                    <li>استعلامات SELECT والفلترة والدوال.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('متوفر', 'res-db')">فحص حالة النسخة</button>
+                <div id="res-db"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-cs.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+
+        <!-- 2. هياكل البيانات C++ -->
+        <details id="book-cpp" class="book-details-box">
+            <summary class="book-summary">هياكل البيانات بلغة C++</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> علوم الحاسوب وهندسة البرمجيات</p>
+                <p><b>النوع:</b> ملخص نهائي</p>
+                <p><b>عدد الصفحات:</b> 110 صفحة</p>
+                <p><b>الحالة:</b> متوفر</p>
+                <hr>
+                <p>شرح مبسط للمصفوفات، القوائم المترابطة، المكدسات، والطوابير مع أكواد تطبيقية.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>Arrays وPointers.</li>
+                    <li>Linked Lists.</li>
+                    <li>Stacks وQueues وتمارين البحث.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('متوفر', 'res-cpp')">فحص حالة النسخة</button>
+                <div id="res-cpp"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-cs.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+
+        <!-- 3. البرمجة الكائنية Java -->
+        <details id="book-java" class="book-details-box">
+            <summary class="book-summary">البرمجة الكائنية بلغة Java</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> علوم الحاسوب وهندسة البرمجيات</p>
+                <p><b>النوع:</b> ملزمة وتمارين</p>
+                <p><b>عدد الصفحات:</b> 160 صفحة</p>
+                <p><b>الحالة:</b> محدود</p>
+                <hr>
+                <p>تغطي الكلاسات، الكائنات، الوراثة، وتعدد الأشكال مع مشاريع عملية.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>Classes وObjects.</li>
+                    <li>Constructors وMethods.</li>
+                    <li>Inheritance وتمارين محلولة.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('محدود', 'res-java')">فحص حالة النسخة</button>
+                <div id="res-java"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-cs.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+
+        <!-- 4. شبكات الحاسوب -->
+        <details id="book-net" class="book-details-box">
+            <summary class="book-summary">مقدمة في شبكات الحاسوب</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> شبكات الحاسوب وتقنية المعلومات</p>
+                <p><b>النوع:</b> كتاب مقرر</p>
+                <p><b>عدد الصفحات:</b> 200 صفحة</p>
+                <p><b>الحالة:</b> متوفر</p>
+                <hr>
+                <p>مرجع شامل للطبقات الفيزيائية، نماذج OSI وTCP/IP، وأجيال الشبكات الخلوية.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>Physical Layer.</li>
+                    <li>OSI وTCP/IP.</li>
+                    <li>أساسيات التوجيه وأجهزة الشبكات.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('متوفر', 'res-net')">فحص حالة النسخة</button>
+                <div id="res-net"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-networks.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+
+        <!-- 5. تقسيم الشبكات -->
+        <details id="book-subnet" class="book-details-box">
+            <summary class="book-summary">ملزمة تقسيم الشبكات IP Subnetting</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> شبكات الحاسوب وتقنية المعلومات</p>
+                <p><b>النوع:</b> ملزمة عملي</p>
+                <p><b>عدد الصفحات:</b> 65 صفحة</p>
+                <p><b>الحالة:</b> متوفر</p>
+                <hr>
+                <p>أمثلة متدرجة لتقسيم الشبكات إلى 4 و8 شبكات فرعية مع حساب الأقنعة.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>IPv4 Addressing.</li>
+                    <li>Subnet Mask.</li>
+                    <li>تقسيم إلى 4 و8 شبكات فرعية.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('متوفر', 'res-subnet')">فحص حالة النسخة</button>
+                <div id="res-subnet"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-networks.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+
+        <!-- 6. HTML وCSS -->
+        <details id="book-htmlcss" class="book-details-box">
+            <summary class="book-summary">أساسيات HTML وCSS</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> تطوير الويب ونظم المعلومات</p>
+                <p><b>النوع:</b> ملزمة محاضرات</p>
+                <p><b>عدد الصفحات:</b> 95 صفحة</p>
+                <p><b>الحالة:</b> متوفر</p>
+                <hr>
+                <p>تغطي وسوم HTML الأساسية، الجداول، القوائم، النماذج، وتنسيقات CSS.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>Basic Tags وTables.</li>
+                    <li>Lists وForms.</li>
+                    <li>Box Model وPosition وMedia.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('متوفر', 'res-htmlcss')">فحص حالة النسخة</button>
+                <div id="res-htmlcss"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-web.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+
+        <!-- 7. JavaScript -->
+        <details id="book-js" class="book-details-box">
+            <summary class="book-summary">مقدمة في JavaScript</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> تطوير الويب ونظم المعلومات</p>
+                <p><b>النوع:</b> ملخص أمثلة</p>
+                <p><b>عدد الصفحات:</b> 80 صفحة</p>
+                <p><b>الحالة:</b> متوفر</p>
+                <hr>
+                <p>شرح المتغيرات، الدوال، DOM، التاريخ والوقت، والجمل الشرطية.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>Functions وVariables.</li>
+                    <li>DOM وinnerHTML.</li>
+                    <li>Dates وIf Condition.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('متوفر', 'res-js')">فحص حالة النسخة</button>
+                <div id="res-js"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-web.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+
+        <!-- 8. الرياضيات والمنطق -->
+        <details id="book-math" class="book-details-box">
+            <summary class="book-summary">بنك أسئلة التفاضل والمنطق</summary>
+            <div class="book-body">
+                <p><b>القسم:</b> الرياضيات والمنطق</p>
+                <p><b>النوع:</b> تمارين محلولة</p>
+                <p><b>عدد الصفحات:</b> 90 صفحة</p>
+                <p><b>الحالة:</b> متوفر</p>
+                <hr>
+                <p>مجموعة تمارين ومراجعات نهائية محلولة خطوة بخطوة للطلاب الجدد.</p>
+                <p><b>أبرز المحاور داخل النسخة:</b></p>
+                <ul>
+                    <li>أساسيات المنطق الرياضي.</li>
+                    <li>الاشتقاق والتفاضل.</li>
+                    <li>تمارين مراجعة شاملة.</li>
+                </ul>
+                <button type="button" onclick="checkStatusByText('متوفر', 'res-math')">فحص حالة النسخة</button>
+                <div id="res-math"></div>
+                <a href="order.html" class="btn">اطلب هذه النسخة</a>
+                <a href="books-math.html" class="btn">العودة لكتب القسم</a>
+            </div>
+        </details>
+    </div>
+
+    <div class="footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مكتبة الملازم والكتب الجامعية</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة الملازم والكتب الجامعية - طلب كتاب</title>
+    <link rel="stylesheet" href="stylecss.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>طلب كتاب أو ملزمة</h1>
+        <p>احجز نسختك الدراسية أو سجل طلب استعارة مباشرة</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">المواد</a>
+        <a href="books.html">الكتب والملازم</a>
+        <a href="order.html">طلب كتاب</a>
+        <a href="help.html">الأسئلة الشائعة</a>
+        <a href="about.html">عن المنصة</a>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2>نموذج حجز نسخة</h2>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="studentName">الاسم الكامل</label>
+                    <input type="text" id="studentName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentId">الرقم الجامعي</label>
+                    <input type="text" id="studentId" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookSelect">الكتاب أو الملزمة</label>
+                    <select id="bookSelect">
+                        <option value="أساسيات قواعد البيانات">أساسيات قواعد البيانات</option>
+                        <option value="هياكل البيانات بلغة C++">هياكل البيانات بلغة C++</option>
+                        <option value="البرمجة الكائنية بلغة Java">البرمجة الكائنية بلغة Java</option>
+                        <option value="مقدمة في شبكات الحاسوب">مقدمة في شبكات الحاسوب</option>
+                        <option value="ملزمة تقسيم الشبكات IP Subnetting">ملزمة تقسيم الشبكات IP Subnetting</option>
+                        <option value="أساسيات HTML وCSS">أساسيات HTML وCSS</option>
+                        <option value="مقدمة في JavaScript">مقدمة في JavaScript</option>
+                        <option value="بنك أسئلة التفاضل والمنطق">بنك أسئلة التفاضل والمنطق</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="copyType">نوع الطلب</label>
+                    <select id="copyType">
+                        <option value="استعارة">استعارة</option>
+                        <option value="شراء نسخة مطبوعة">شراء نسخة مطبوعة</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="copiesCount">عدد النسخ</label>
+                    <input type="number" id="copiesCount" value="1" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">ملاحظات إضافية</label>
+                    <textarea id="notes" rows="3"></textarea>
+                </div>
+
+                <button type="submit">إرسال الطلب</button>
+                <button type="button" id="clearOrdersBtn">مسح سجل الطلبات</button>
+            </form>
+
+        </div>
+
+        <div class="card">
+            <h3>الطلبات المسجلة في هذه الجلسة</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>الطالب</th>
+                        <th>الرقم الجامعي</th>
+                        <th>الكتاب</th>
+                        <th>النوع</th>
+                        <th>العدد</th>
+                        <th>الوقت</th>
+                    </tr>
+                </thead>
+                <tbody id="ordersTableBody">
+                    <tr>
+                        <td colspan="6">لا توجد طلبات مسجلة بعد.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مكتبة الملازم والكتب الجامعية</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

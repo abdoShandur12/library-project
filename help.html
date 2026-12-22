@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة الملازم والكتب الجامعية - الأسئلة الشائعة</title>
+    <link rel="stylesheet" href="stylecss.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>الأسئلة الشائعة</h1>
+        <p>إجابات سريعة حول الاستعارة، الحجز، والملازم الدراسية</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">المواد</a>
+        <a href="books.html">الكتب والملازم</a>
+        <a href="order.html">طلب كتاب</a>
+        <a href="help.html">الأسئلة الشائعة</a>
+        <a href="about.html">عن المنصة</a>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h3>كيف أحجز كتاباً أو ملزمة؟</h3>
+            <button type="button" class="btn" onclick="toggleAnswer('faq1')">عرض الإجابة</button>
+            <div id="faq1" style="display: none;">
+                <p>ادخل إلى صفحة <a href="order.html">طلب كتاب</a>، عبّئ بياناتك واختر الكتاب أو الملزمة ثم اضغط إرسال الطلب ليُسجل في جدول الجلسة.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>هل تبقى الطلبات بعد إغلاق المتصفح؟</h3>
+            <button type="button" class="btn" onclick="toggleAnswer('faq2')">عرض الإجابة</button>
+            <div id="faq2" style="display: none;">
+                <p>لا، الطلبات تُحفظ مؤقتاً في نفس الجلسة عبر <code>sessionStorage</code> وتُمسح عند إغلاق النافذة أو الضغط على زر مسح سجل الطلبات.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>كيف أعرف توفر النسخة قبل الطلب؟</h3>
+            <button type="button" class="btn" onclick="toggleAnswer('faq3')">عرض الإجابة</button>
+            <div id="faq3" style="display: none;">
+                <p>راجع قسم <a href="books.html">الكتب والملازم</a> أو صفحات الأقسام الفرعية لمعرفة حالة التوفر الحالية.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>ما مدة الاستعارة المسموحة؟</h3>
+            <button type="button" class="btn" onclick="toggleAnswer('faq4')">عرض الإجابة</button>
+            <div id="faq4" style="display: none;">
+                <p>تختلف المدة حسب نوع النسخة والمقرر، ويمكن توضيح أي استثناء في خانة الملاحظات الإضافية أثناء الطلب.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مكتبة الملازم والكتب الجامعية</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
